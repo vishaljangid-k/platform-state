@@ -7,11 +7,11 @@ metadata:
     team: payments
     managed-by: kratix
 data:
-  instanceId: "i-f4d45a533a38c301f"
+  instanceId: "i-b21138eed75121528"
   instanceType: "t3.micro"
-  publicIp: "172.31.32.19"
+  publicIp: "10.241.32.11"
   loadBalancerType: "nlb"
-  loadBalancerDns: "payments-api-1-nlb-51288728d502450e.elb.localhost.floci.io"
+  loadBalancerDns: "payments-api-1-nlb-a5d0758c3bcb4de0.elb.localhost.floci.io"
   dnsName: ""
   location: "bangkok-dc"
   region: "us-east-1"
