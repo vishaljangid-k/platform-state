@@ -7,9 +7,9 @@ metadata:
     team: platform
     managed-by: kratix
 data:
-  instanceId: "i-b35177a97fea9e9c1"
+  instanceId: "i-27ade58959a06190f"
   instanceType: "t3.micro"
-  publicIp: "10.241.0.11"
+  publicIp: "10.240.0.11"
   loadBalancerType: "none"
   loadBalancerDns: ""
   dnsName: ""
