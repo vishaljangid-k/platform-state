@@ -7,9 +7,9 @@ metadata:
     team: orders
     managed-by: kratix
 data:
-  instanceId: "i-43dcb904894cb8e1c"
+  instanceId: "i-4c3ed4452373319ff"
   instanceType: "t3.small"
-  publicIp: "172.31.32.18"
+  publicIp: "10.241.32.10"
   loadBalancerType: "none"
   loadBalancerDns: ""
   dnsName: ""
