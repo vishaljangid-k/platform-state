@@ -7,9 +7,9 @@ metadata:
     team: payments
     managed-by: kratix
 data:
-  instanceId: "i-9bf600af279d8a562"
+  instanceId: "i-53f27ffa83614940e"
   instanceType: "t3.micro"
-  publicIp: "10.242.0.11"
+  publicIp: "172.31.0.10"
   loadBalancerType: "none"
   loadBalancerDns: ""
   dnsName: ""
