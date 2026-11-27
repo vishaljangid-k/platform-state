@@ -7,6 +7,6 @@ metadata:
     team: platform
     managed-by: kratix
 data:
-  bucketName: "platform-checkout-data-4ea80a"
-  bucketArn: "arn:aws:s3:::platform-checkout-data-4ea80a"
+  bucketName: "platform-checkout-data-742a2c"
+  bucketArn: "arn:aws:s3:::platform-checkout-data-742a2c"
   region: "us-east-1"
